@@ -58,6 +58,7 @@
   "projects.visitWebsite": "Visit website",
   "projects.viewOnGitHub": "View on GitHub",
 
+  "projects.kapa.description": "Graduation management platform for committees and graduates, live at kapaformaturas.com.br. A full product built from scratch: .NET API with JWT auth and rotating refresh tokens, background workers, payments and subscriptions via Mercado Pago, observability and integration tests against a real database; app and public site in React + TypeScript.",
   "projects.picodohorizonte.description": "Backend application for a craft beverages portfolio, enabling administrative management of products, categories, and related content. Designed to support an admin dashboard with secure control over catalog data and business rules.",
   "projects.wifi-bh.description": "Web application for managing public Wi-Fi points in Belo Horizonte. Users can add new points, rate existing ones with stars, import data from PBH CSV files, and view all registered points with coordinates and ratings.",
   "projects.bustracker.description": "Real-time bus tracking system for Belo Horizonte, using public API data from PBH (Prefeitura de Belo Horizonte). It includes a REST API for querying stops, lines and arrival predictions, a background worker for collecting real-time bus positions, and a GTFS data importer.",

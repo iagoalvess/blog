@@ -12,6 +12,7 @@ export interface BrowserProject {
   tech: string[];
   category: string;
   featured?: boolean;
+  highlight?: boolean;
 }
 
 interface Labels {
@@ -36,7 +37,13 @@ function ProjectCard({
   labels: Labels;
 }) {
   return (
-    <div className="flex-col divide-y divide-zinc-400 overflow-hidden rounded ring-1 ring-zinc-400 dark:divide-zinc-500 dark:ring-zinc-500">
+    <div
+      className={`flex-col divide-y divide-zinc-400 overflow-hidden rounded dark:divide-zinc-500 ${
+        project.highlight
+          ? "shadow-lg shadow-sky-500/20 ring-2 ring-sky-500 dark:ring-sky-600"
+          : "ring-1 ring-zinc-400 dark:ring-zinc-500"
+      }`}
+    >
       <div className="flex items-center justify-between gap-4 p-4 max-sm:flex-col">
         <h3 className="flex items-center gap-2 text-xl">
           {project.name}

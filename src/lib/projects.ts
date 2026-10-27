@@ -8,9 +8,20 @@ export interface Project {
   tech: string[];
   category: Category;
   featured?: boolean;
+  highlight?: boolean;
 }
 
 export const projects: Project[] = [
+  {
+    name: "Kapa Formaturas",
+    descriptionKey: "projects.kapa.description",
+    githubUrl: "https://github.com/iagoalvess/kapa-backend",
+    websiteUrl: "https://kapaformaturas.com.br",
+    tech: ["C#", ".NET", "PostgreSQL", "React", "TypeScript"],
+    category: "apps",
+    featured: true,
+    highlight: true,
+  },
   {
     name: "bustracker",
     descriptionKey: "projects.bustracker.description",
@@ -110,6 +121,8 @@ export const techColors: Record<string, string> = {
   RabbitMQ: "bg-[#FF6600] text-zinc-100",
   "C++": "bg-[#00D8FE] text-zinc-950",
   Python: "bg-[#3776AB] text-zinc-100",
+  React: "bg-[#61DAFB] text-zinc-950",
+  TypeScript: "bg-[#3178C6] text-zinc-100",
 };
 
 // ordem de exibição dos filtros: as que mais aparecem primeiro
