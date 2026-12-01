@@ -23,7 +23,7 @@ export const projects: Project[] = [
     highlight: true,
   },
   {
-    name: "Uai, Cadê o Busão?",
+    name: "Uai, cadê o busão?",
     descriptionKey: "projects.cade-o-busao.description",
     githubUrl: "https://github.com/iagoalvess/cade-o-busao",
     websiteUrl: "https://cadeobusao.pages.dev",
