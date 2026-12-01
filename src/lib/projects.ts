@@ -26,7 +26,7 @@ export const projects: Project[] = [
     name: "Uai, Cadê o Busão?",
     descriptionKey: "projects.cade-o-busao.description",
     githubUrl: "https://github.com/iagoalvess/cade-o-busao",
-    websiteUrl: "https://cade-o-busao-k93.pages.dev",
+    websiteUrl: "https://cadeobusao.pages.dev",
     tech: ["TypeScript", "React", "Tailwind CSS"],
     category: "apps",
     featured: true,
