@@ -27,6 +27,10 @@ const groups: { labelKey: string; items: string[] }[] = [
     labelKey: "stack.tools",
     items: ["Docker", "Git", "GitLab", "GitHub"],
   },
+  {
+    labelKey: "stack.ai",
+    items: ["Claude Code", "AI Agents", "MCP", "LLMs", "Text-to-SQL", "Machine Learning"],
+  },
 ];
 
 export const stackItems = groups.flatMap((group) => group.items);
