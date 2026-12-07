@@ -32,6 +32,15 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: "Leon",
+    descriptionKey: "projects.leon.description",
+    githubUrl: "https://github.com/iagoalvess/leon",
+    websiteUrl: "https://leon-english.pages.dev",
+    tech: ["TypeScript", "Cloudflare Workers", "React"],
+    category: "apps",
+    featured: true,
+  },
+  {
     name: "user-service/email-service",
     descriptionKey: "projects.user-service.description",
     githubUrl: "https://github.com/iagoalvess/user-service",
@@ -124,6 +133,7 @@ export const techColors: Record<string, string> = {
   Python: "bg-[#3776AB] text-zinc-100",
   React: "bg-[#61DAFB] text-zinc-950",
   TypeScript: "bg-[#3178C6] text-zinc-100",
+  "Cloudflare Workers": "bg-[#F38020] text-zinc-950",
 };
 
 // ordem de exibição dos filtros: as que mais aparecem primeiro
