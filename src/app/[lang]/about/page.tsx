@@ -37,8 +37,6 @@ export default function AboutPage({ params }: { params: { lang: Lang } }) {
             (UFMG)
           </a>
         </p>
-        <p>{t("about.p4", lang)}</p>
-        <p>{t("about.p5", lang)}</p>
         <p>{t("about.p6", lang)}</p>
         <p className="text-center">
           <Link
