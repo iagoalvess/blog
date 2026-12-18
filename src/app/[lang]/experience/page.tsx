@@ -28,7 +28,7 @@ interface Role {
 const roles: Role[] = [
   {
     id: "experience.dev",
-    bullets: 5,
+    bullets: 9,
     current: true,
     tech: [
       "C#",
@@ -36,6 +36,8 @@ const roles: Role[] = [
       ".NET Framework",
       "ASP.NET Core",
       "Entity Framework",
+      "Hangfire",
+      "React",
       "Java",
       "Spring Boot",
       "REST APIs",
@@ -47,6 +49,7 @@ const roles: Role[] = [
       "AI Agents",
       "MCP",
       "LLMs",
+      "Machine Learning",
     ],
   },
   {
