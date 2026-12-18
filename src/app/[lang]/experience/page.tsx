@@ -28,7 +28,7 @@ interface Role {
 const roles: Role[] = [
   {
     id: "experience.dev",
-    bullets: 10,
+    bullets: 6,
     current: true,
     tech: [
       "C#",
