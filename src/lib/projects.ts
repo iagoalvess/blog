@@ -3,7 +3,8 @@ export type Category = "apps" | "academic";
 export interface Project {
   name: string;
   descriptionKey: string;
-  githubUrl: string;
+  /** Sem ele (repositório privado), o card mostra só o site. */
+  githubUrl?: string;
   websiteUrl?: string;
   tech: string[];
   category: Category;
@@ -15,7 +16,6 @@ export const projects: Project[] = [
   {
     name: "Kapa Formaturas",
     descriptionKey: "projects.kapa.description",
-    githubUrl: "https://github.com/iagoalvess/kapa-backend",
     websiteUrl: "https://kapaformaturas.com.br",
     tech: ["C#", ".NET", "PostgreSQL", "React", "TypeScript"],
     category: "apps",
@@ -23,11 +23,29 @@ export const projects: Project[] = [
     highlight: true,
   },
   {
+    name: "Morar onde, uai?",
+    descriptionKey: "projects.morar-onde-uai.description",
+    githubUrl: "https://github.com/iagoalvess/morar-onde-uai",
+    websiteUrl: "https://morar-onde-uai.pages.dev",
+    tech: ["TypeScript", "React", "Cloudflare Workers"],
+    category: "apps",
+    featured: true,
+  },
+  {
     name: "Uai, cadê o busão?",
     descriptionKey: "projects.cade-o-busao.description",
     githubUrl: "https://github.com/iagoalvess/cade-o-busao",
     websiteUrl: "https://cadeobusao.pages.dev",
-    tech: ["TypeScript", "React", "Tailwind CSS"],
+    tech: ["TypeScript", "React"],
+    category: "apps",
+    featured: true,
+  },
+  {
+    name: "BH em Foco",
+    descriptionKey: "projects.bh-em-foco.description",
+    githubUrl: "https://github.com/iagoalvess/bh-em-foco",
+    websiteUrl: "https://bh-em-foco.pages.dev",
+    tech: ["TypeScript", "JavaScript"],
     category: "apps",
     featured: true,
   },
@@ -49,17 +67,25 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: "Vida em BH",
+    descriptionKey: "projects.vida-em-bh.description",
+    githubUrl: "https://github.com/iagoalvess/vida-em-bh",
+    websiteUrl: "https://vida-em-bh.pages.dev",
+    tech: ["JavaScript"],
+    category: "apps",
+  },
+  {
     name: "wifi-bh",
     descriptionKey: "projects.wifi-bh.description",
     githubUrl: "https://github.com/iagoalvess/wifibh",
     tech: ["C#", ".NET", "PostgreSQL", "PostGIS"],
     category: "apps",
-    featured: true,
   },
   {
     name: "picodohorizonte",
     descriptionKey: "projects.picodohorizonte.description",
     githubUrl: "https://github.com/iagoalvess/picodohorizonte-backend",
+    websiteUrl: "https://picodohorizonte.com.br",
     tech: ["C#", ".NET", "PostgreSQL"],
     category: "apps",
   },
@@ -133,6 +159,7 @@ export const techColors: Record<string, string> = {
   Python: "bg-[#3776AB] text-zinc-100",
   React: "bg-[#61DAFB] text-zinc-950",
   TypeScript: "bg-[#3178C6] text-zinc-100",
+  JavaScript: "bg-[#F7DF1E] text-zinc-950",
   "Cloudflare Workers": "bg-[#F38020] text-zinc-950",
 };
 

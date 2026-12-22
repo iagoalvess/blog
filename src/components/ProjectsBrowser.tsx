@@ -7,7 +7,7 @@ import { techColors } from "../lib/projects";
 export interface BrowserProject {
   name: string;
   description: string;
-  githubUrl: string;
+  githubUrl?: string;
   websiteUrl?: string;
   tech: string[];
   category: string;
@@ -76,13 +76,15 @@ function ProjectCard({
             <Globe strokeWidth={1.4} className="size-5" /> {labels.website}
           </a>
         )}
-        <a
-          href={project.githubUrl}
-          target="_blank"
-          className="flex grow items-center justify-center gap-2 py-4 transition-all sm:hover:bg-zinc-200 sm:dark:hover:bg-zinc-800"
-        >
-          <GitBranch strokeWidth={1.4} className="size-5" /> {labels.github}
-        </a>
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            className="flex grow items-center justify-center gap-2 py-4 transition-all sm:hover:bg-zinc-200 sm:dark:hover:bg-zinc-800"
+          >
+            <GitBranch strokeWidth={1.4} className="size-5" /> {labels.github}
+          </a>
+        )}
       </div>
     </div>
   );
@@ -140,7 +142,7 @@ export default function ProjectsBrowser({
                 </h2>
                 {items.map((project) => (
                   <ProjectCard
-                    key={project.githubUrl}
+                    key={project.name}
                     project={project}
                     labels={labels}
                   />
