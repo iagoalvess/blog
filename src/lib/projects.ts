@@ -53,7 +53,7 @@ export const projects: Project[] = [
     name: "Leon",
     descriptionKey: "projects.leon.description",
     githubUrl: "https://github.com/iagoalvess/leon",
-    websiteUrl: "https://leon.lab31.com.br",
+    websiteUrl: "https://leon-english.pages.dev",
     tech: ["TypeScript", "Cloudflare Workers", "React"],
     category: "apps",
     featured: true,
