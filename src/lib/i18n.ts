@@ -21,7 +21,7 @@ export function translator(lang: Lang) {
   return (key: string) => t(key, lang);
 }
 
-export const siteUrl = "https://blog-iago-alves.vercel.app";
+export const siteUrl = "https://iagoalves.pages.dev";
 
 export const htmlLang: Record<Lang, string> = { pt: "pt-BR", en: "en" };
 

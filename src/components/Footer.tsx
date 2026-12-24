@@ -6,7 +6,7 @@ export default function Footer({ lang }: { lang: Lang }) {
       <div className="flex items-center gap-4">
         <a
           className="decoration-zinc-500 underline-offset-4 transition-all sm:hover:underline dark:decoration-zinc-400"
-          href="https://github.com/iagoalvess/blog"
+          href="https://github.com/iagoalvess/portfolio"
           target="_blank"
         >
           {t("footer.code", lang)}

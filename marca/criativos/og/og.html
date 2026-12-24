@@ -1,0 +1,51 @@
+<!doctype html>
+<!--
+  Imagem de compartilhamento (public/og-pt.png e public/og-en.png). Para gerar, com o Chrome:
+  chrome --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=5000 \
+    --screenshot=public/og-pt.png "file:///<pasta do projeto>/marca/criativos/og/og.html?pt"
+  (o mesmo com "?en" para a versão em inglês)
+-->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link href="https://fonts.googleapis.com/css2?family=Karla&display=block" rel="stylesheet" />
+    <style>
+      body {
+        box-sizing: border-box;
+        width: 1200px;
+        height: 630px;
+        margin: 0;
+        padding: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+        background: #18181b;
+        color: #e4e4e7;
+        font: 26px Karla, sans-serif;
+      }
+      h1 { margin: 0; font-size: 76px; font-weight: 400; }
+      p { margin: 0; }
+      #titulo { font-size: 40px; color: #a1a1aa; }
+      ul { display: flex; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none; }
+      li { border: 1px solid #52525b; border-radius: 999px; padding: 8px 24px; }
+      #url { color: #0ea5e9; }
+    </style>
+  </head>
+  <body>
+    <h1>Iago Alves</h1>
+    <p id="titulo"></p>
+    <ul>
+      <li>C# / .NET</li>
+      <li>Java / Spring Boot</li>
+      <li>PostgreSQL · SQL Server · MySQL</li>
+      <li>Docker</li>
+    </ul>
+    <p id="url">iagoalves.lab31.com.br</p>
+    <script>
+      // mesmos textos de home.title em messages/
+      const titulos = { pt: "Desenvolvedor backend", en: "Backend developer" };
+      document.getElementById("titulo").textContent = titulos[location.search.slice(1)] ?? titulos.pt;
+    </script>
+  </body>
+</html>

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Karla } from "next/font/google";
 import Script from "next/script";
 import { notFound } from "next/navigation";
-import { Analytics } from "@vercel/analytics/next";
 import "../globals.css";
 import Header from "./Header";
 import Footer from "../../components/Footer";
@@ -40,7 +39,11 @@ export function generateMetadata({
       title: t("meta.title", lang),
       description: t("meta.home.description", lang),
       locale: lang === "pt" ? "pt_BR" : "en_US",
+      images: [
+        { url: `/og-${lang}.png`, width: 1200, height: 630, alt: "Iago Alves" },
+      ],
     },
+    twitter: { card: "summary_large_image" },
   };
 }
 
@@ -62,7 +65,6 @@ export default function RootLayout({
   return (
     <html lang={htmlLang[lang]} className="min-h-screen scroll-smooth">
       <body className={`${karla.className} min-h-full px-6`}>
-        <Analytics />
         <Script id="theme-toggle" strategy="beforeInteractive">
           {`document.documentElement.classList.toggle("dark", localStorage.theme ===
         "dark" || (!("theme" in localStorage) &&

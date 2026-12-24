@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:caminho*",
+      "destination": "https://iagoalves.pages.dev/:caminho*",
+      "permanent": false
+    }
+  ]
+}

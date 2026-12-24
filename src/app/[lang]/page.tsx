@@ -155,7 +155,7 @@ const personSchema = (lang: Lang) => ({
   jobTitle: t("header.role", lang),
   email: `mailto:${EMAIL}`,
   url: `${siteUrl}/${lang}`,
-  image: `${siteUrl}/${lang}/opengraph-image`,
+  image: `${siteUrl}/og-${lang}.png`,
   description: t("meta.home.description", lang),
   knowsAbout: stackItems,
   knowsLanguage: ["pt-BR", "en"],
