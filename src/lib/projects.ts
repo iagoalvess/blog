@@ -25,7 +25,7 @@ export const projects: Project[] = [
   {
     name: "Morar em BH",
     descriptionKey: "projects.morar-em-bh.description",
-    githubUrl: "https://github.com/iagoalvess/morar-onde-uai",
+    githubUrl: "https://github.com/iagoalvess/morar-em-bh",
     websiteUrl: "https://morar-onde-uai.pages.dev",
     tech: ["TypeScript", "React", "Cloudflare Workers"],
     category: "apps",
@@ -34,7 +34,7 @@ export const projects: Project[] = [
   {
     name: "Busão em BH",
     descriptionKey: "projects.busao-em-bh.description",
-    githubUrl: "https://github.com/iagoalvess/cade-o-busao",
+    githubUrl: "https://github.com/iagoalvess/busao-em-bh",
     websiteUrl: "https://cadeobusao.pages.dev",
     tech: ["TypeScript", "React"],
     category: "apps",
@@ -43,7 +43,7 @@ export const projects: Project[] = [
   {
     name: "Segurança em BH",
     descriptionKey: "projects.seguranca-em-bh.description",
-    githubUrl: "https://github.com/iagoalvess/bh-em-foco",
+    githubUrl: "https://github.com/iagoalvess/seguranca-em-bh",
     websiteUrl: "https://bh-em-foco.pages.dev",
     tech: ["TypeScript", "JavaScript"],
     category: "apps",
