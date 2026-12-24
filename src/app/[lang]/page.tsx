@@ -7,7 +7,7 @@ import DownloadCV from "../../components/DownloadCV";
 import Stack, { stackItems } from "../../components/Stack";
 import { Lang, siteUrl, t } from "../../lib/i18n";
 
-const EMAIL = "iagoalves.voador@gmail.com";
+const EMAIL = "iagoalves@lab31.com.br";
 const LINKEDIN = "https://www.linkedin.com/in/iago-alvess";
 const GITHUB = "https://github.com/iagoalvess";
 

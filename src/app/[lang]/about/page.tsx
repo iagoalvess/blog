@@ -57,9 +57,7 @@ export default function AboutPage({ params }: { params: { lang: Lang } }) {
           >
             LinkedIn
           </a>{" "}
-          <a href="mailto:iagoalves.voador@gmail.com">
-            iagoalves.voador@gmail.com
-          </a>
+          <a href="mailto:iagoalves@lab31.com.br">iagoalves@lab31.com.br</a>
         </p>
         <p>{t("about.signoff", lang)}</p>
       </article>
